@@ -1,6 +1,6 @@
 # HerRei/homebrew-tap
 
-Homebrew cask for [LocalSR](https://herrei.github.io/localsr/), which upscales,
+Homebrew cask for [LocalSR](https://localsr.com/), which upscales,
 denoises and restores photos and video on your own Mac.
 
 ```bash
@@ -54,7 +54,7 @@ installed the optional `localsr-next` command, delete the link
 ## How the cask stays current
 
 `.github/workflows/bump.yml` reads the update feed
-(`https://herrei.github.io/localsr/updates/beta.json`) every six hours. When the
+(`https://localsr.com/updates/beta.json`) every six hours. When the
 feed names a new version, the workflow takes the DMG checksum from the GitHub
 release, refuses it unless the release's `.sha256` file says the same, installs
 the cask on a clean macOS runner, checks the code signature and notarization,

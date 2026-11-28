@@ -5,12 +5,12 @@ cask "localsr" do
   url "https://github.com/HerRei/local-upscale/releases/download/v#{version}/LocalSR-v#{version}-macOS-arm64.dmg"
   name "LocalSR"
   desc "Upscale, denoise and restore photos and video on your own computer"
-  homepage "https://herrei.github.io/localsr/"
+  homepage "https://localsr.com/"
 
   # The app's own update feed: every LocalSR release is a GitHub pre-release,
   # which the GitHub strategies skip.
   livecheck do
-    url "https://herrei.github.io/localsr/updates/beta.json"
+    url "https://localsr.com/updates/beta.json"
     strategy :json do |json|
       json["version"]
     end

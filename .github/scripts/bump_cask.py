@@ -20,7 +20,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-FEED_URL = "https://herrei.github.io/localsr/updates/beta.json"
+FEED_URL = "https://localsr.com/updates/beta.json"
 RELEASES_API = "https://api.github.com/repos/HerRei/local-upscale/releases/tags/v{version}"
 DMG_NAME = "LocalSR-v{version}-macOS-arm64.dmg"
 CASK = Path(__file__).resolve().parents[2] / "Casks" / "localsr.rb"
