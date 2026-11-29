@@ -28,6 +28,7 @@ cask "localsr" do
     "~/Library/Caches/LocalSR",
     "~/Library/Caches/localsr-next",
     "~/Library/Caches/localsr-worker",
+    "~/Library/HTTPStorages/localsr-worker",
     "~/Library/Preferences/com.localsr.desktop.next.plist",
     "~/Library/Preferences/com.localsr.desktop.plist",
     "~/Library/Preferences/com.localsr.LocalSR.plist",
