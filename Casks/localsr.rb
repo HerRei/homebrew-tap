@@ -1,6 +1,6 @@
 cask "localsr" do
-  version "0.6.4-beta"
-  sha256 "5929b887aa56b4189ef0083d816627fe86db21f4eb361585c759b4d152dc367e"
+  version "0.7.0-beta"
+  sha256 "3bd16a5f3007264360ce4da15c5a4497a5467589e2f39b17f82aeb55c060a850"
 
   url "https://github.com/HerRei/local-upscale/releases/download/v#{version}/LocalSR-v#{version}-macOS-arm64.dmg"
   name "LocalSR"
